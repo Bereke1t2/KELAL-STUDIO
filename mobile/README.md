@@ -1,11 +1,10 @@
 # Kelal Studio — Mobile
 
-<!-- Badges Section Placeholder -->
 [![Flutter](https://img.shields.io/badge/Flutter-3.44.4-02569B?logo=flutter&logoColor=white)](#)
 [![Dart](https://img.shields.io/badge/Dart-3.12+-0175C2?logo=dart&logoColor=white)](#)
 [![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android-lightgrey)](#)
 [![Architecture](https://img.shields.io/badge/Architecture-Clean%20Architecture-teal)](#)
-[![CI](https://img.shields.io/badge/CI-Passing-brightgreen)](#)
+[![mobile-ci](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/mobile-ci.yml/badge.svg?branch=main)](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/mobile-ci.yml)
 
 A bilingual (English / Amharic) social media caption, graphic, and video generation platform purpose-built for Ethiopian business owners.
 
@@ -14,18 +13,6 @@ A bilingual (English / Amharic) social media caption, graphic, and video generat
 ## Overview
 
 **Kelal Studio Mobile** is the primary, load-bearing client application for the Kelal Studio platform. It enables merchants, entrepreneurs, and content creators to go from an initial marketing concept to a production-ready, on-brand graphic or video with local Amharic copy—directly from iOS and Android devices.
-
----
-
-## Screenshots Placeholder
-
-| Idea Composer | Canvas Editor | Brand Kit & Preview |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/composer.png" width="240" alt="Idea Composer Placeholder"/> | <img src="docs/screenshots/editor.png" width="240" alt="Canvas Editor Placeholder"/> | <img src="docs/screenshots/brand_kit.png" width="240" alt="Brand Kit Preview Placeholder"/> |
-
-| Post Reminders | Local Drafts | Bilingual Interface (EN/AM) |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/reminders.png" width="240" alt="Reminders Placeholder"/> | <img src="docs/screenshots/drafts.png" width="240" alt="Drafts Persistence Placeholder"/> | <img src="docs/screenshots/localization.png" width="240" alt="Bilingual Interface Placeholder"/> |
 
 ---
 
