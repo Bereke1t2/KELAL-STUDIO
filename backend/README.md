@@ -1,12 +1,11 @@
 # Kelal Studio — Backend (Go API)
 
-<!-- Badges Section Placeholder -->
-[![Go](https://img.shields.io/badge/Go-1.25-00ADD8?logo=go&logoColor=white)](#)
+[![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)](#)
 [![Framework](https://img.shields.io/badge/Framework-Gin-008ECF)](#)
 [![ORM](https://img.shields.io/badge/ORM-GORM-blue)](#)
 [![Database](https://img.shields.io/badge/Database-PostgreSQL%2016-336791?logo=postgresql&logoColor=white)](#)
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.0-green?logo=openapi-initiative&logoColor=white)](#)
-[![CI](https://img.shields.io/badge/CI-Passing-brightgreen)](#)
+[![backend-ci](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/backend-ci.yml/badge.svg?branch=main)](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/backend-ci.yml)
 
 The backend REST API powering Kelal Studio, a bilingual (Amharic/English) social media content generation platform for Ethiopian businesses.
 
@@ -46,7 +45,7 @@ The Kelal Studio API is architected around **Feature-First Clean Architecture**.
 
 | Component | Technology | Version | Purpose |
 |---|---|---|---|
-| **Language** | Go | `1.25.0` | High-concurrency backend runtime |
+| **Language** | Go | `1.26.0` | High-concurrency backend runtime |
 | **HTTP Framework** | Gin (`gin-gonic/gin`) | `v1.10.1` | High-performance HTTP router and middleware engine |
 | **ORM** | GORM (`gorm.io/gorm`) | `v1.25.12` | Relational data persistence & migrations |
 | **Database Driver** | PostgreSQL (`pgx/v5`) | `v1.5.11` / `v5.9.2` | Production-grade PostgreSQL connection pooling |
@@ -61,7 +60,7 @@ The Kelal Studio API is architected around **Feature-First Clean Architecture**.
 
 Before setting up the service locally, ensure you have installed:
 
-- **Go SDK**: `1.25+`
+- **Go SDK**: `1.26+`
 - **Docker & Docker Compose**: For launching local PostgreSQL instances
 - **Make**: For executing build, test, and lifecycle targets
 - **External AI Providers (Optional)**: Keys for Gemini (`GEMINI_API_KEY`) or OpenAI (`OPENAI_API_KEY`). The service defaults to deterministic mock stubs (`TEXT_PROVIDER_ORDER=stub`, `IMAGE_PROVIDER_ORDER=stub`), so external provider keys are not required for local development.
