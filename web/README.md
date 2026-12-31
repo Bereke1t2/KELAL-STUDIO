@@ -1,13 +1,12 @@
 # Kelal Studio — Web (Admin & Brand Kit Portal)
 
-<!-- Badges Section Placeholder -->
 [![React](https://img.shields.io/badge/React-19.2.8-61DAFB?logo=react&logoColor=black)](#)
 [![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-3178C6?logo=typescript&logoColor=white)](#)
 [![Vite](https://img.shields.io/badge/Vite-8.2.2-646CFF?logo=vite&logoColor=white)](#)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3.3-38B2AC?logo=tailwind-css&logoColor=white)](#)
 [![React Router](https://img.shields.io/badge/React_Router-8.3.0-CA4245?logo=react-router&logoColor=white)](#)
 [![Vitest](https://img.shields.io/badge/Vitest-4.1.11-6E9F18?logo=vitest&logoColor=white)](#)
-[![CI](https://img.shields.io/badge/CI-Passing-brightgreen)](#)
+[![web-ci](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/web-ci.yml/badge.svg?branch=main)](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/web-ci.yml)
 
 A web dashboard for Kelal Studio businesses to manage brand kits and content settings, paired with administrative oversight tools for platform moderation and usage governance.
 

@@ -1,22 +1,14 @@
 # Kelal Studio (ቀላል ስቱዲዮ)
 
-<!-- Badges Section Placeholder -->
 [![License](https://img.shields.io/badge/License-Proprietary-blue)](#)
 [![Mobile](https://img.shields.io/badge/Mobile-Flutter%203.44-02569B?logo=flutter&logoColor=white)](#)
-[![Backend](https://img.shields.io/badge/Backend-Go%201.25-00ADD8?logo=go&logoColor=white)](#)
+[![Backend](https://img.shields.io/badge/Backend-Go%201.26-00ADD8?logo=go&logoColor=white)](#)
 [![Web](https://img.shields.io/badge/Web-React%2019-61DAFB?logo=react&logoColor=black)](#)
-[![Build Status](https://img.shields.io/badge/CI-Passing-brightgreen)](#)
+[![backend-ci](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/backend-ci.yml/badge.svg?branch=main)](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/backend-ci.yml)
+[![mobile-ci](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/mobile-ci.yml/badge.svg?branch=main)](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/mobile-ci.yml)
+[![web-ci](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/web-ci.yml/badge.svg?branch=main)](https://github.com/Bereke1t2/KELAL-STUDIO/actions/workflows/web-ci.yml)
 
 A bilingual (Amharic/English) AI content-generation app for Ethiopian businesses. Compose an idea, generate a caption + on-brand graphic, edit it, export it — from a phone. See `docs/Kelal_Studio_PRD.pdf` for the full product spec.
-
-## Overview
-
-<!-- Overview GIF / Demo Walkthrough Placeholder -->
-<p align="center">
-  <img src="docs/screenshots/overview_walkthrough.gif" alt="Kelal Studio Platform Overview Walkthrough" width="720"/>
-</p>
-
----
 
 ## Table of Contents
 
